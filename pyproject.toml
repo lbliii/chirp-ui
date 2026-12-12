@@ -303,6 +303,9 @@ docs-emit-manifest.shell = "mkdir -p site/public && python -m chirp_ui.manifest 
 docs-emit-manifest.help = "Emit chirpui component manifest to site/public/chirpui.manifest.json"
 docs-build-all = { sequence = ["docs-build", "docs-emit-manifest"], help = "Build Bengal site and emit the component manifest" }
 
+design-ratchet = { cmd = "python -m chirp_ui.design_ratchet --baseline design-ratchet.baseline.json src/chirp_ui/templates/css/partials src/chirp_ui/templates/themes", help = "Fail when design-language regressions rise above the baseline" }
+opal-check = { cmd = "python scripts/build_opal_theme.py --check", help = "Fail when the generated Opal theme is stale" }
+
 # CI Pipeline
 ci = { sequence = [
     "lint",
@@ -313,6 +316,8 @@ ci = { sequence = [
     "css-contract-check",
     "css-transition-check",
     "css-concat-check",
+    "design-ratchet",
+    "opal-check",
     "ty",
     "test",
     "test-js",
@@ -326,6 +331,8 @@ check = { sequence = [
     "css-check",
     "css-contract-check",
     "css-transition-check",
+    "design-ratchet",
+    "opal-check",
     "ty",
 ], help = "Quick check (no tests)" }
 # Pre-PR gate a contributor runs before opening a PR. Runs the full blocking

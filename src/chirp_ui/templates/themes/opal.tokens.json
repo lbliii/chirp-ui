@@ -1,0 +1,164 @@
+{
+  "name": "opal",
+  "generator": "chirp_ui.design_language",
+  "root": {
+    "--chirpui-glass-light-origin": {
+      "value": "0% 0%",
+      "role": "Where the key light sits"
+    },
+    "--chirpui-glass-blur": {
+      "value": "10px",
+      "role": "Blur behind glass controls"
+    },
+    "--chirpui-glass-blur-overlay": {
+      "value": "20px",
+      "role": "Blur behind menus, palettes and sheets"
+    },
+    "--chirpui-brand-gold": {
+      "value": "#d9a441",
+      "role": "Opal Gold brand mark"
+    },
+    "--chirpui-brand-midnight": {
+      "value": "#16141f",
+      "role": "Midnight indigo brand field"
+    }
+  },
+  "modes": {
+    "--chirpui-bg": {
+      "light": "#f6f4fb",
+      "dark": "#16141f",
+      "role": "Page field"
+    },
+    "--chirpui-bg-subtle": {
+      "light": "#eeedf6",
+      "dark": "#1c1a28",
+      "role": "Quiet field"
+    },
+    "--chirpui-surface": {
+      "light": "#ffffff",
+      "dark": "#232134",
+      "role": "Opaque reading surface"
+    },
+    "--chirpui-surface-alt": {
+      "light": "#f3f1f9",
+      "dark": "#2a2740",
+      "role": "Alternate reading surface"
+    },
+    "--chirpui-surface-elevated": {
+      "light": "#ffffff",
+      "dark": "#2f2c45",
+      "role": "Raised opaque surface"
+    },
+    "--chirpui-border": {
+      "light": "#d9d3e6",
+      "dark": "#3d3956",
+      "role": "Hairline"
+    },
+    "--chirpui-text": {
+      "light": "#221f33",
+      "dark": "#ece8f6",
+      "role": "Body text"
+    },
+    "--chirpui-text-muted": {
+      "light": "#5c5672",
+      "dark": "#b3abc8",
+      "role": "Secondary text"
+    },
+    "--chirpui-accent": {
+      "light": "#655082",
+      "dark": "#b1a1d0",
+      "role": "Violet accent"
+    },
+    "--chirpui-accent-hover": {
+      "light": "#54426e",
+      "dark": "#c9bce6",
+      "role": "Accent hover"
+    },
+    "--chirpui-accent-secondary": {
+      "light": "#166b7a",
+      "dark": "#84bed6",
+      "role": "Cool accent"
+    },
+    "--chirpui-on-accent": {
+      "light": "#ffffff",
+      "dark": "#16141f",
+      "role": "Text on accent"
+    },
+    "--chirpui-primary": {
+      "light": "var(--chirpui-accent)",
+      "dark": "var(--chirpui-accent)",
+      "role": "Primary"
+    },
+    "--chirpui-muted": {
+      "light": "var(--chirpui-text-muted)",
+      "dark": "var(--chirpui-text-muted)",
+      "role": "Muted"
+    },
+    "--chirpui-focus-ring": {
+      "light": "rgba(101, 80, 130, 0.4)",
+      "dark": "rgba(132, 190, 214, 0.5)",
+      "role": "Focus ring"
+    },
+    "--chirpui-glass-bg": {
+      "light": "rgba(255, 255, 255, 0.58)",
+      "dark": "rgba(35, 33, 52, 0.62)",
+      "role": "Glass fill"
+    },
+    "--chirpui-glass-border": {
+      "light": "rgba(180, 165, 210, 0.7)",
+      "dark": "rgba(167, 157, 200, 0.45)",
+      "role": "Glass edge"
+    },
+    "--chirpui-frosted-bg": {
+      "light": "rgba(255, 255, 255, 0.72)",
+      "dark": "rgba(35, 33, 52, 0.78)",
+      "role": "Frosted fill"
+    },
+    "--chirpui-frosted-border": {
+      "light": "rgba(180, 165, 210, 0.8)",
+      "dark": "rgba(167, 157, 200, 0.55)",
+      "role": "Frosted edge"
+    },
+    "--chirpui-glass-rim": {
+      "light": "linear-gradient(125deg, #6596b3, #f5e1fa 35%, #907fa6 62%, #a0808d)",
+      "dark": "linear-gradient(125deg, #84bed6, #f5e1fa 35%, #b1a1d0 62%, #aa899e)",
+      "role": "Thin-film rim: cyan, pearl, violet, copper"
+    },
+    "--chirpui-glass-specular": {
+      "light": "radial-gradient(120% 90% at var(--chirpui-glass-light-origin), rgba(255, 255, 255, 0.75), rgba(245, 225, 250, 0.25) 35%, transparent 62%)",
+      "dark": "radial-gradient(120% 90% at var(--chirpui-glass-light-origin), rgba(245, 225, 250, 0.2), rgba(156, 145, 211, 0.1) 35%, transparent 62%)",
+      "role": "Pearl specular where the light lands"
+    },
+    "--chirpui-glass-highlight": {
+      "light": "inset 0 1px 0 rgba(255, 255, 255, 0.85)",
+      "dark": "inset 0 1px 0 rgba(156, 145, 211, 0.35)",
+      "role": "Top-edge light"
+    },
+    "--chirpui-glass-lift": {
+      "light": "0 18px 40px rgba(34, 31, 51, 0.12), 0 2px 6px rgba(34, 31, 51, 0.06)",
+      "dark": "0 18px 40px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.25)",
+      "role": "Diffused shadow under lifted glass"
+    },
+    "--chirpui-glass-selection": {
+      "light": "#dce3f6",
+      "dark": "#363247",
+      "role": "Selected control fill"
+    },
+    "--chirpui-glass-selection-edge": {
+      "light": "#818fb1",
+      "dark": "#88809d",
+      "role": "Selection lens edge"
+    },
+    "--chirpui-glass-halo": {
+      "light": "rgba(194, 174, 234, 0.45)",
+      "dark": "rgba(194, 174, 234, 0.35)",
+      "role": "Send and focus glow"
+    }
+  },
+  "rules": [
+    "Glass belongs to navigation, controls and overlays; reading surfaces stay opaque.",
+    "One key light, upper left, mirrored for right-to-left.",
+    "Reduced transparency, increased contrast and forced colors use solid surfaces.",
+    "Never place a text label next to an icon; use one or the other."
+  ]
+}

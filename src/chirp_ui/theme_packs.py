@@ -56,6 +56,13 @@ THEME_PACKS: tuple[ThemePack, ...] = (
         maturity="experimental",
     ),
     ThemePack(
+        name="opal",
+        label="Opal",
+        path="themes/opal.css",
+        description="Glass, diffused light and pearl on midnight indigo, generated from the shared design language.",
+        maturity="experimental",
+    ),
+    ThemePack(
         name="sage",
         label="Sage",
         path="themes/sage.css",
