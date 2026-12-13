@@ -202,3 +202,4 @@ Darker code blocks:
 :root {
     --chirpui-code-bg: light-dark(#e2e8f0, #334155);
 }
+```

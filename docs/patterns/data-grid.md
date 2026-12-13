@@ -11,7 +11,7 @@ See also:
 
 - [COMPONENT-OPTIONS.md § Data Grid](../COMPONENT-OPTIONS.md)
 - [UI-LAYERS.md](../fundamentals/ui-layers.md)
-- [HTMX-PATTERNS.md](../HTMX-PATTERNS.md)
+- [HTMX patterns](../components/htmx-patterns.md)
 
 ## The typed state helper: `chirp_ui.grid_state`
 
