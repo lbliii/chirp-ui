@@ -1,5 +1,5 @@
-api/__main__	api/chirp_ui/__main__/
-api/_macro_introspect	api/chirp_ui/_macro_introspect/
+api/__main__	api/chirp_ui/
+api/_macro_introspect	api/chirp_ui/
 api/alpine	api/chirp_ui/alpine/
 api/blocks_gallery	api/chirp_ui/blocks_gallery/
 api/components	api/chirp_ui/components/

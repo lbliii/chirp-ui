@@ -11,7 +11,7 @@ category: app-shell
 
 # UI layers & terms
 
-This page aligns with the **Chirp** guide: [UI layers & shell regions](https://lbliii.github.io/chirp/docs/guides/ui-layers/) (same concepts; Chirp owns the `chirp.shell_regions` constants).
+This page aligns with the **Chirp** guide: [UI layers & shell regions](https://lbliii.github.io/chirp/docs/build-apps/ui-extensions/ui-layers/) (same concepts; Chirp owns the `chirp.shell_regions` constants).
 
 ## Quick glossary
 
@@ -46,7 +46,7 @@ Minimal pattern:
 {% extends "chirpui/app_shell_layout.html" %}
 ```
 
-See the Chirp guide [Filesystem routing](https://lbliii.github.io/chirp/docs/routing/filesystem-routing/) for the routing-side contract.
+See the Chirp guide [Filesystem routing](https://lbliii.github.io/chirp/docs/build-apps/pages-navigation/filesystem-routing/) for the routing-side contract.
 
 ## chirp-ui responsibilities
 
