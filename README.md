@@ -4,26 +4,26 @@
 [![Tests](https://github.com/lbliii/chirp-ui/actions/workflows/tests.yml/badge.svg)](https://github.com/lbliii/chirp-ui/actions/workflows/tests.yml)
 [![Python 3.14+](https://img.shields.io/badge/python-3.14+-blue.svg)](https://pypi.org/project/chirp-ui/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Status: Pre-alpha](https://img.shields.io/badge/status-pre--alpha-orange.svg)](https://pypi.org/project/chirp-ui/)
+[![Status: Deprecated](https://img.shields.io/badge/status-deprecated-orange.svg)](https://pypi.org/project/chirp-ui/)
 
-**Maintain a Chirp UI application**
+**Deprecated · Migration guide**
 
 Find the macro, styles and behavior behind an existing screen. Move a field into a template your app owns without changing how its form submits.
 
 [Migrate one field](https://lbliii.github.io/chirp-ui/docs/get-started/app-owned-field/) · [Browse components](https://lbliii.github.io/chirp-ui/docs/components/) · [Architecture](docs/architecture-guide.md)
 
-**Pre-alpha · Python 3.14+**
+**Chirp UI is deprecated.** Use HTML, Kida components and CSS owned by your application for new work. Existing releases and the component reference remain available for migration.
 
-```bash
-pip install 'bengal-chirp[ui]'
-```
+Keep the versions in your lockfile while you migrate. Replace one component at a time, verify form submission and keyboard behavior, then remove the integration helper, stylesheet links and package once the last import is gone.
 
 Keep the app's existing integration and assets while replacing one component.
 Start with the [email field walkthrough](https://lbliii.github.io/chirp-ui/docs/get-started/app-owned-field/).
 For a new app use [Chirp's templates and HTML](https://lbliii.github.io/chirp/docs/get-started/).
 The component reference remains available for existing users.
 
-## Existing Chirp applications
+## Recognizing an existing integration
+
+Older versions of Chirp used this registration pattern. Remove it after migrating the last component.
 
 ```python
 from chirp import App, AppConfig, use_chirp_ui

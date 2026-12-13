@@ -5,7 +5,7 @@ presentation:
   - scripts
 site:
   name: Chirp UI
-  tagline: Existing integrations
+  tagline: Deprecated · Migration guide
   description: Find the macro, styles and behavior behind an existing screen. Move
     a field into a template your app owns without changing how its form submits.
   mark: C
