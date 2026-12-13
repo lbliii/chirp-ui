@@ -153,7 +153,7 @@ def test_manifest_projects_theme_packs() -> None:
     m = build_manifest()
 
     assert m["theme_packs"] == [pack.as_mapping() for pack in THEME_PACKS]
-    assert [pack["name"] for pack in m["theme_packs"]] == ["atlas", "ember", "sage"]
+    assert [pack["name"] for pack in m["theme_packs"]] == ["atlas", "ember", "opal", "sage"]
     assert all(pack["modes"] == ["light", "dark", "system"] for pack in m["theme_packs"])
 
 

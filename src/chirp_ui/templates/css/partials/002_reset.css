@@ -521,6 +521,21 @@ body {
         rgba(255, 255, 255, 0.4),
         rgba(71, 85, 105, 0.3)
     );
+    /* Glass language: light, rim and lift. Neutral defaults here; theme packs
+       such as Opal (generated from chirp_ui.design_language) set the full
+       treatment. */
+    --chirpui-glass-light-origin: 0% 0%;
+    --chirpui-glass-blur: 10px;
+    --chirpui-glass-blur-overlay: 20px;
+    --chirpui-glass-rim: linear-gradient(var(--chirpui-glass-border), var(--chirpui-glass-border));
+    --chirpui-glass-specular: linear-gradient(transparent, transparent);
+    --chirpui-glass-highlight: inset 0 1px 0 light-dark(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.08));
+    --chirpui-glass-lift: 0 1px 2px rgba(0, 0, 0, 0.06);
+    --chirpui-glass-selection: var(--chirpui-surface-alt);
+    --chirpui-glass-selection-edge: var(--chirpui-border);
+    --chirpui-glass-halo: transparent;
+    --chirpui-brand-gold: #d9a441;
+    --chirpui-brand-midnight: #16141f;
     --chirpui-frosted-bg: light-dark(
         rgba(255, 255, 255, 0.4),
         rgba(30, 41, 59, 0.5)

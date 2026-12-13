@@ -26386,18 +26386,18 @@
       "explicit_trim_classes": 98
     },
     "token_categories": {
-      "color": 142,
+      "color": 149,
       "component": 141,
-      "elevation": 7,
-      "layout": 51,
+      "elevation": 11,
+      "layout": 52,
       "motion": 24,
       "radius": 7,
       "spacing": 46,
       "typography": 48
     },
     "total_components": 381,
-    "total_theme_packs": 3,
-    "total_tokens": 466
+    "total_theme_packs": 4,
+    "total_tokens": 478
   },
   "theme_packs": [
     {
@@ -26423,6 +26423,18 @@
       ],
       "name": "ember",
       "path": "themes/ember.css"
+    },
+    {
+      "description": "Glass, diffused light and pearl on midnight indigo, generated from the shared design language.",
+      "label": "Opal",
+      "maturity": "experimental",
+      "modes": [
+        "light",
+        "dark",
+        "system"
+      ],
+      "name": "opal",
+      "path": "themes/opal.css"
     },
     {
       "description": "Low-glare green palette for review, planning, and knowledge work.",
@@ -26667,6 +26679,14 @@
       "scope": "global"
     },
     "--chirpui-border-subtle": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-brand-gold": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-brand-midnight": {
       "category": "color",
       "scope": "global"
     },
@@ -27106,7 +27126,47 @@
       "category": "color",
       "scope": "global"
     },
+    "--chirpui-glass-blur": {
+      "category": "elevation",
+      "scope": "global"
+    },
+    "--chirpui-glass-blur-overlay": {
+      "category": "elevation",
+      "scope": "global"
+    },
     "--chirpui-glass-border": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-glass-halo": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-glass-highlight": {
+      "category": "elevation",
+      "scope": "global"
+    },
+    "--chirpui-glass-lift": {
+      "category": "elevation",
+      "scope": "global"
+    },
+    "--chirpui-glass-light-origin": {
+      "category": "layout",
+      "scope": "global"
+    },
+    "--chirpui-glass-rim": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-glass-selection": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-glass-selection-edge": {
+      "category": "color",
+      "scope": "global"
+    },
+    "--chirpui-glass-specular": {
       "category": "color",
       "scope": "global"
     },

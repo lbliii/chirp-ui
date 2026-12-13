@@ -146,10 +146,10 @@ def test_theme_pack_catalog_is_immutable_and_ordered() -> None:
 
     assert chirp_ui.list_theme_packs() is THEME_PACKS
     assert contract.theme_packs is THEME_PACKS
-    assert [pack.name for pack in THEME_PACKS] == ["atlas", "ember", "sage"]
+    assert [pack.name for pack in THEME_PACKS] == ["atlas", "ember", "opal", "sage"]
     assert chirp_ui.get_theme_pack("ember").path == "themes/ember.css"
     assert chirp_ui.get_theme_pack("missing") is None
-    assert [pack["name"] for pack in contract["theme_packs"]] == ["atlas", "ember", "sage"]
+    assert [pack["name"] for pack in contract["theme_packs"]] == ["atlas", "ember", "opal", "sage"]
     assert all(pack.modes == ("light", "dark", "system") for pack in THEME_PACKS)
 
 

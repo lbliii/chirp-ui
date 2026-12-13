@@ -1,0 +1,114 @@
+{
+  "files": {
+    "src/chirp_ui/templates/css/partials/045_card.css": {
+      "glass_on_reading": 0,
+      "raw_color": 0,
+      "translucency_without_fallback": 1
+    },
+    "src/chirp_ui/templates/css/partials/046_video-card.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/048_video-thumbnail.css": {
+      "glass_on_reading": 0,
+      "raw_color": 3,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/052_modal.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 1
+    },
+    "src/chirp_ui/templates/css/partials/053_drawer.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 1
+    },
+    "src/chirp_ui/templates/css/partials/083_app-shell.css": {
+      "glass_on_reading": 0,
+      "raw_color": 0,
+      "translucency_without_fallback": 2
+    },
+    "src/chirp_ui/templates/css/partials/085_command-palette.css": {
+      "glass_on_reading": 0,
+      "raw_color": 2,
+      "translucency_without_fallback": 1
+    },
+    "src/chirp_ui/templates/css/partials/093_notification-dot.css": {
+      "glass_on_reading": 0,
+      "raw_color": 2,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/106_floating-dock.css": {
+      "glass_on_reading": 0,
+      "raw_color": 0,
+      "translucency_without_fallback": 1
+    },
+    "src/chirp_ui/templates/css/partials/115_glitch-text.css": {
+      "glass_on_reading": 0,
+      "raw_color": 2,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/116_neon-text.css": {
+      "glass_on_reading": 0,
+      "raw_color": 3,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/117_aurora-background.css": {
+      "glass_on_reading": 0,
+      "raw_color": 3,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/118_scanline-overlay.css": {
+      "glass_on_reading": 0,
+      "raw_color": 19,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/146_ascii-indicator-light.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/147_ascii-tile-button.css": {
+      "glass_on_reading": 0,
+      "raw_color": 3,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/149_ascii-fader.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/150_ascii-vu-meter.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/151_ascii-7-segment-display.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/155_ascii-split-flap-display.css": {
+      "glass_on_reading": 0,
+      "raw_color": 30,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/156_ascii-ticker.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 0
+    },
+    "src/chirp_ui/templates/css/partials/158_row-component-enhancements.css": {
+      "glass_on_reading": 0,
+      "raw_color": 1,
+      "translucency_without_fallback": 2
+    }
+  },
+  "metrics": [
+    "raw_color",
+    "translucency_without_fallback",
+    "glass_on_reading"
+  ]
+}
