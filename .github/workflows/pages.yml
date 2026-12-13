@@ -27,43 +27,41 @@ jobs:
         with:
           python-version: "3.14t"
 
-      - name: Cache uv dependencies
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/uv
-          key: uv-${{ runner.os }}-${{ hashFiles('uv.lock') }}
-          restore-keys: |
-            uv-${{ runner.os }}-
-
       - name: Install dependencies
         run: uv sync --group docs
         env:
           PYTHON_GIL: "0"
 
-      # Gate the public deploy BEFORE the cached Bengal build runs.
+      # Gate the public deploy before publishing.
       # `make release-preflight` enforces artifact freshness for PyPI releases;
       # the Pages path reused none of it, so a push that left chirpui.css /
       # manifest.json / COMPONENT-OPTIONS.md stale would still publish the live
       # site. `poe deploy-gate` = verify-generated (build-css/manifest/docs
       # freshness) + theme-guards (template reachability + packaging/icon
       # reference). No JS lint, no full test suite, so it fails fast and keeps
-      # the cached-build flow cheap.
+      # the build cheap.
       - name: Gate deploy on freshness + theme guards
         run: uv run poe deploy-gate
         env:
           PYTHON_GIL: "0"
 
-      - name: Cache Bengal build state
-        uses: actions/cache@v6
+      - name: Check out the Furatena publisher
+        uses: actions/checkout@v4
         with:
-          path: site/.bengal
-          key: bengal-${{ runner.os }}-${{ hashFiles('uv.lock', 'pyproject.toml', 'site/config/**', 'site/content/**', 'site/assets/**', 'src/bengal_themes/chirp_theme/**', 'src/chirp_ui/components.py', 'src/chirp_ui/manifest.py', 'src/chirp_ui/templates/**') }}
-          # No restore-keys - we want exact match for correctness
+          repository: lbliii/furatena
+          ref: 997df9da28d7d1a9ecdd2da175551753bc0786dc
+          path: .publisher
+          persist-credentials: false
 
-      - name: Build documentation site
-        run: uv run bengal build --source site --environment production --clean-output
+      - name: Check and export the public guide
         env:
           PYTHON_GIL: "0"
+        run: |
+          uv sync --project .publisher --python 3.14t --locked --no-dev
+          fura=.publisher/.venv/bin/fura
+          "$fura" --app-root site check --content-only --warnings-as-errors
+          "$fura" --app-root site export --fresh --base-path /chirp-ui --base-url https://lbliii.github.io/chirp-ui
+          touch site/public/.nojekyll
 
       - name: Emit Chirp UI manifest
         run: |
@@ -72,15 +70,13 @@ jobs:
         env:
           PYTHON_GIL: "0"
 
-      - name: Prepare for upload
-        run: |
-          touch site/public/.nojekyll
-          echo "" > site/public/.gitignore
+      - name: Verify and stage Pages
+        run: .publisher/.venv/bin/python site/verify_pages.py
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: site/public
+          path: site/pages
 
   deploy:
     environment:

@@ -14,11 +14,10 @@ icon: download
 
 ## Requirements
 
-:::{checklist} Prerequisites
-:show-progress:
+**Prerequisites**
+
 - [ ] Python 3.14+ installed
 - [ ] Chirp installed (for full integration) or Kida (for standalone use)
-:::{/checklist}
 
 ## Install
 
@@ -39,7 +38,7 @@ pip install chirp-ui
 
 :::{/tab-item}
 
-:::{tab-item} With Chirp (recommended)
+:::{tab-item} Existing Chirp integration
 
 ```bash
 uv add "bengal-chirp[ui]"
@@ -65,12 +64,11 @@ theme. If you build a documentation or marketing site with
 separate install — `uv add chirp-ui` registers it through the
 `bengal.themes` entry point (`chirp-theme = "bengal_themes.chirp_theme"`).
 
-:::{checklist} Theme prerequisites
-:show-progress:
+**Theme prerequisites**
+
 - [ ] Bengal **>=0.3.3** (needed for `library_asset_tags()`, which links the
   bundled `chirpui.css`)
 - [ ] `chirp-ui` installed (brings the theme via its `bengal.themes` entry point)
-:::{/checklist}
 
 Point your Bengal site config at the theme by setting `theme.name`:
 

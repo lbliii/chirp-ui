@@ -4,6 +4,7 @@ description: Developer resources for chirp-ui — API reference, source repo, an
 draft: false
 weight: 90
 lang: en
+layout: doc
 type: dev
 ---
 

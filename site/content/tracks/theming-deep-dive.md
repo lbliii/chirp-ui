@@ -4,6 +4,7 @@ description: "Go beyond the defaults: the packaged theme, its built-in controls,
 draft: false
 weight: 20
 lang: en
+layout: doc
 type: track
 track_id: theming-deep-dive
 keywords: [chirp-ui, theming, chirp-theme, controls, chrome, track]

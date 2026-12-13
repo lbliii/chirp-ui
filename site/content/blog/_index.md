@@ -4,6 +4,7 @@ description: Notes on building server-rendered UI with chirp-ui, htmx, and Alpin
 draft: false
 weight: 60
 lang: en
+layout: doc
 type: blog
 keywords: [chirp-ui, blog, htmx, alpine, server-rendered, kida]
 

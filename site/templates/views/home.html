@@ -1,0 +1,20 @@
+{% extends "layouts/docs_app.html" %}
+{% from "components/marketing.html" import marketing_container %}
+{% block app_content %}
+{% call marketing_container() %}
+<article class="chirp-theme-page__article">
+  <header class="chirp-theme-home__hero-copy" style="max-width: 42rem; margin: 0 auto 2rem">
+    <p class="chirp-theme-home__hero-eyebrow">Chirp UI · Existing integrations</p>
+    <h1 class="chirp-theme-home__hero-title">Maintain a Chirp UI application</h1>
+    <p class="chirp-theme-home__hero-lede">Find the macro, styles and behavior behind an existing screen. Move a field into a template your app owns without changing how its form submits.</p>
+    <p class="chirp-theme-home__actions">
+      <a class="fura-marketing-button fura-marketing-button--primary" href="/docs/get-started/app-owned-field/">Migrate one field</a>
+      <a class="chirp-theme-home__hero-link" href="/docs/components/">Browse components</a>
+    </p>
+  </header>
+  <div class="prose docs-content chirp-theme-docs-layout__content">
+    {{ node | doc_body | boost_doc_links }}
+  </div>
+</article>
+{% end %}
+{% end %}

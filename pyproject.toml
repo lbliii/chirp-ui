@@ -50,6 +50,7 @@ chirp-ui = "chirp_ui.__main__:main"
 chirp-theme = "bengal_themes.chirp_theme"
 
 [project.urls]
+Documentation = "https://lbliii.github.io/chirp-ui/"
 Homepage = "https://github.com/lbliii/chirp-ui"
 Repository = "https://github.com/lbliii/chirp-ui"
 
