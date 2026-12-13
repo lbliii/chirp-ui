@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install chirp-ui using pip or uv
+description: Reproduce an existing installation before migrating its components
 draft: false
 weight: 10
 lang: en
@@ -12,6 +12,10 @@ icon: download
 
 # Installation
 
+**Chirp UI is deprecated.** Use HTML, Kida components and CSS owned by your application for new work. Existing releases and the component reference remain available for migration.
+
+Keep the versions in your lockfile while you migrate. Replace one component at a time, verify form submission and keyboard behavior, then remove the integration helper, stylesheet links and package once the last import is gone.
+
 ## Requirements
 
 **Prerequisites**
@@ -19,35 +23,11 @@ icon: download
 - [ ] Python 3.14+ installed
 - [ ] Chirp installed (for full integration) or Kida (for standalone use)
 
-## Install
+## Reproduce a previous installation
 
-:::{tab-set}
-:::{tab-item} uv
+Use the versions recorded by your application. With uv, run `uv sync --frozen` in the existing project. For pip, install the pinned requirements used by the last working release. The Chirp UI extra and integration helper are being removed from Chirp.
 
-```bash
-uv add chirp-ui
-```
-
-:::{/tab-item}
-
-:::{tab-item} pip
-
-```bash
-pip install chirp-ui
-```
-
-:::{/tab-item}
-
-:::{tab-item} Existing Chirp integration
-
-```bash
-uv add "bengal-chirp[ui]"
-# or
-pip install "bengal-chirp[ui]"
-```
-
-:::{/tab-item}
-:::{/tab-set}
+See [Move one field into your app](/docs/get-started/app-owned-field/) for a first change that preserves form behavior.
 
 ## Verify Installation
 
