@@ -3,6 +3,7 @@ presentation:
   skin: lagoon
   trusted_capabilities:
   - scripts
+brand: true
 site:
   name: Chirp UI
   tagline: Deprecated · Migration guide
