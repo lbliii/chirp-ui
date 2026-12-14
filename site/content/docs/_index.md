@@ -12,6 +12,12 @@ cascade:
   type: doc
 ---
 
+**Chirp UI is deprecated.** Use HTML, Kida components and CSS owned by your application for new work. Existing releases and the component reference remain available for migration.
+
+Keep the versions in your lockfile while you migrate. Replace one component at a time, verify form submission and keyboard behavior, then remove the integration helper, stylesheet links and package once the last import is gone.
+
+[Move a field into your own template](/docs/get-started/app-owned-field/)
+
 ## Learn chirp-ui
 
 <div class="chirpui-grid chirpui-grid--cols-2 chirpui-grid--gap-md chirp-theme-directive-cards">

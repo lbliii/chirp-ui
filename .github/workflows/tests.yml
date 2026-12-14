@@ -13,7 +13,8 @@ concurrency:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # The pinned Playwright build supports Chromium on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     # Backstop: the unit gate plus focused browser smoke normally finishes well
     # below this ceiling. A generous bound
     # bounds any hung step (e.g. a stalled `setup-uv` interpreter download) at

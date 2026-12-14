@@ -46,6 +46,7 @@ manifest fields, and migration rules should come from the canonical source.
 | `site/content/docs/components/tabs.md` | Components | `docs/components/tabs-anatomy.md`, `docs/components/shell-tabs-contract.md`, `docs/patterns/navigation.md` | Keep as published mirror and preserve route-tab vs ARIA-tab distinction. |
 | `site/content/docs/components/type-aware-rendering.md` | Components | `docs/COMPONENT-OPTIONS.md` | Keep facts tied to `description_list` generated reference. |
 | `site/content/docs/get-started/_index.md` | Get Started | `README.md`, `docs/safety/anti-footguns.md` | Keep short; point deeper architecture to durable docs. |
+| `site/content/docs/get-started/app-owned-field.md` | Get Started | `README.md` | Preserve submission, labels and validation when moving a field into an app-owned Kida template. |
 | `site/content/docs/get-started/installation.md` | Get Started | `README.md`, `pyproject.toml` | Keep install commands and version examples in sync with package metadata. |
 | `site/content/docs/patterns/_index.md` | Patterns | `docs/patterns/navigation.md`, `docs/patterns/search-shell-recipes.md`, `docs/decisions/layout-affinity.md`, `docs/patterns/product-page-patterns.md`, `docs/patterns/media-site-patterns.md`, `docs/patterns/forum-site-patterns.md` | Keep as index; avoid inventing pattern contracts. |
 | `site/content/docs/patterns/forums.md` | Patterns | `docs/patterns/forum-site-patterns.md` | Keep published summary with canonical guide link. |

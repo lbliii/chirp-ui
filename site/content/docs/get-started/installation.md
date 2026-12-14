@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install chirp-ui using pip or uv
+description: Reproduce an existing installation before migrating its components
 draft: false
 weight: 10
 lang: en
@@ -12,43 +12,22 @@ icon: download
 
 # Installation
 
+**Chirp UI is deprecated.** Use HTML, Kida components and CSS owned by your application for new work. Existing releases and the component reference remain available for migration.
+
+Keep the versions in your lockfile while you migrate. Replace one component at a time, verify form submission and keyboard behavior, then remove the integration helper, stylesheet links and package once the last import is gone.
+
 ## Requirements
 
-:::{checklist} Prerequisites
-:show-progress:
+**Prerequisites**
+
 - [ ] Python 3.14+ installed
 - [ ] Chirp installed (for full integration) or Kida (for standalone use)
-:::{/checklist}
 
-## Install
+## Reproduce a previous installation
 
-:::{tab-set}
-:::{tab-item} uv
+Use the versions recorded by your application. With uv, run `uv sync --frozen` in the existing project. For pip, install the pinned requirements used by the last working release. The Chirp UI extra and integration helper are being removed from Chirp.
 
-```bash
-uv add chirp-ui
-```
-
-:::{/tab-item}
-
-:::{tab-item} pip
-
-```bash
-pip install chirp-ui
-```
-
-:::{/tab-item}
-
-:::{tab-item} With Chirp (recommended)
-
-```bash
-uv add "bengal-chirp[ui]"
-# or
-pip install "bengal-chirp[ui]"
-```
-
-:::{/tab-item}
-:::{/tab-set}
+See [Move one field into your app](/docs/get-started/app-owned-field/) for a first change that preserves form behavior.
 
 ## Verify Installation
 
@@ -65,12 +44,11 @@ theme. If you build a documentation or marketing site with
 separate install — `uv add chirp-ui` registers it through the
 `bengal.themes` entry point (`chirp-theme = "bengal_themes.chirp_theme"`).
 
-:::{checklist} Theme prerequisites
-:show-progress:
+**Theme prerequisites**
+
 - [ ] Bengal **>=0.3.3** (needed for `library_asset_tags()`, which links the
   bundled `chirpui.css`)
 - [ ] `chirp-ui` installed (brings the theme via its `bengal.themes` entry point)
-:::{/checklist}
 
 Point your Bengal site config at the theme by setting `theme.name`:
 

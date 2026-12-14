@@ -4,21 +4,26 @@
 [![Tests](https://github.com/lbliii/chirp-ui/actions/workflows/tests.yml/badge.svg)](https://github.com/lbliii/chirp-ui/actions/workflows/tests.yml)
 [![Python 3.14+](https://img.shields.io/badge/python-3.14+-blue.svg)](https://pypi.org/project/chirp-ui/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Status: Alpha](https://img.shields.io/badge/status-alpha-orange.svg)](https://pypi.org/project/chirp-ui/)
+[![Status: Deprecated](https://img.shields.io/badge/status-deprecated-orange.svg)](https://pypi.org/project/chirp-ui/)
 
-**Python-native UI components for Chirp and Kida apps.**
+**Deprecated · Migration guide**
 
-chirp-ui gives server-rendered Python apps a real component vocabulary:
-Kida macros, typed variants and sizes, registry-cited CSS classes, design
-tokens, htmx/Alpine interaction patterns, and an agent-groundable manifest.
-No Node pipeline. No utility-class vocabulary. No mystery CSS strings that
-your Python tests and tools cannot see.
+Find the macro, styles and behavior behind an existing screen. Move a field into a template your app owns without changing how its form submits.
 
-## Quick Start
+[Migrate one field](https://lbliii.github.io/chirp-ui/docs/get-started/app-owned-field/) · [Browse components](https://lbliii.github.io/chirp-ui/docs/components/) · [Architecture](docs/architecture-guide.md)
 
-```bash
-pip install chirp chirp-ui
-```
+**Chirp UI is deprecated.** Use HTML, Kida components and CSS owned by your application for new work. Existing releases and the component reference remain available for migration.
+
+Keep the versions in your lockfile while you migrate. Replace one component at a time, verify form submission and keyboard behavior, then remove the integration helper, stylesheet links and package once the last import is gone.
+
+Keep the app's existing integration and assets while replacing one component.
+Start with the [email field walkthrough](https://lbliii.github.io/chirp-ui/docs/get-started/app-owned-field/).
+For a new app use [Chirp's templates and HTML](https://lbliii.github.io/chirp/docs/get-started/).
+The component reference remains available for existing users.
+
+## Recognizing an existing integration
+
+Older versions of Chirp used this registration pattern. Remove it after migrating the last component.
 
 ```python
 from chirp import App, AppConfig, use_chirp_ui
@@ -188,15 +193,15 @@ Fresh apps should start with a token-only app theme layer loaded after
 `/theme-packs` matrix for visual comparison.
 
 For token and override details, see
-[APP-THEME.md](docs/APP-THEME.md),
-[TOKENS.md](docs/TOKENS.md),
-[CSS-OVERRIDE-SURFACE.md](docs/CSS-OVERRIDE-SURFACE.md), and
+[APP-THEME.md](docs/theming/app-theme.md),
+[TOKENS.md](docs/fundamentals/tokens.md),
+[CSS-OVERRIDE-SURFACE.md](docs/fundamentals/css-override-surface.md), and
 [COMPONENT-OPTIONS.md](docs/COMPONENT-OPTIONS.md).
 
 High-traffic components also support descriptor-backed visual presets through
 macro parameters such as `appearance="outlined"` and `tone="danger"`.
 Use these instead of hand-written preset classes. See
-[APPEARANCE-TONE.md](docs/APPEARANCE-TONE.md) for the pilot vocabulary and
+[APPEARANCE-TONE.md](docs/components/appearance-tone.md) for the pilot vocabulary and
 migration map.
 
 ## Interactivity
@@ -206,11 +211,11 @@ Alpine-native where browser state is the right tool.
 
 | Pattern | Components and docs |
 |---|---|
-| HTMX fragments | `fragment_island`, `poll_trigger`, `oob`, `infinite_scroll`, [HTMX-PATTERNS.md](docs/HTMX-PATTERNS.md) |
-| Alpine behavior | `dropdown`, `modal`, `tray`, `tabs`, `theme_toggle`, `copy_btn`, [ALPINE-MAGICS.md](docs/ALPINE-MAGICS.md) |
-| App shell swaps | `app_shell`, `shell_frame`, `route_tabs`, [SHELL-TABS-CONTRACT.md](docs/SHELL-TABS-CONTRACT.md) |
-| High-state islands | `island_root`, `grid_state`, `wizard_state`, `upload_state`, [DND-FRAGMENT-ISLAND.md](docs/DND-FRAGMENT-ISLAND.md) |
-| Streaming | `streaming_block`, `sse_status`, `model_card`, `copy_btn`, [HTMX-ADVANCEMENT.md](docs/HTMX-ADVANCEMENT.md) |
+| HTMX fragments | `fragment_island`, `poll_trigger`, `oob`, `infinite_scroll`, [HTMX-PATTERNS.md](docs/components/htmx-patterns.md) |
+| Alpine behavior | `dropdown`, `modal`, `tray`, `tabs`, `theme_toggle`, `copy_btn`, [ALPINE-MAGICS.md](docs/components/alpine-magics.md) |
+| App shell swaps | `app_shell`, `shell_frame`, `route_tabs`, [SHELL-TABS-CONTRACT.md](docs/components/shell-tabs-contract.md) |
+| High-state islands | `island_root`, `grid_state`, `wizard_state`, `upload_state`, [DND-FRAGMENT-ISLAND.md](docs/components/dnd-fragment-island.md) |
+| Streaming | `streaming_block`, `sse_status`, `model_card`, `copy_btn`, [HTMX-ADVANCEMENT.md](docs/decisions/htmx-advancement.md) |
 
 Named Alpine controllers live in `chirpui-alpine.js` and register through
 `Alpine.safeData()`, so htmx swaps can initialize behavior safely. Component
@@ -341,24 +346,6 @@ chirp-ui is pre-1.0 and shipped. Core principles are stable: Python-native
 components, registry-cited CSS, no utility vocabulary, htmx/Alpine defaults,
 and free-threading-ready tooling. Some variants, experimental effects, and
 legacy compatibility classes can still move before 1.0.
-
-## The Bengal Ecosystem
-
-chirp-ui is part of a pure-Python stack built for Python 3.14t free-threading.
-
-| | | | |
-|--:|---|---|---|
-| **ᓚᘏᗢ** | [Bengal](https://github.com/lbliii/bengal) | Static site generator | [Docs](https://lbliii.github.io/bengal/) |
-| **∿∿** | [Purr](https://github.com/lbliii/purr) | Content runtime | - |
-| **⌁⌁** | [Chirp](https://github.com/lbliii/chirp) | Web framework | [Docs](https://lbliii.github.io/chirp/) |
-| **ʘ** | **chirp-ui** | Python-native UI components | [Docs](https://lbliii.github.io/chirp-ui/) |
-| **=^..^=** | [Pounce](https://github.com/lbliii/pounce) | ASGI server | [Docs](https://lbliii.github.io/pounce/) |
-| **)彡** | [Kida](https://github.com/lbliii/kida) | Component template engine | [Docs](https://lbliii.github.io/kida/) |
-| **ฅᨐฅ** | [Patitas](https://github.com/lbliii/patitas) | Markdown parser | [Docs](https://lbliii.github.io/patitas/) |
-| **⌾⌾⌾** | [Rosettes](https://github.com/lbliii/rosettes) | Syntax highlighter | [Docs](https://lbliii.github.io/rosettes/) |
-| **ᓃ‿ᓃ** | [Milo](https://github.com/lbliii/milo-cli) | Terminal UI framework | [Docs](https://lbliii.github.io/milo-cli/) |
-
-Python-native. Free-threading ready. No npm required.
 
 ## License
 

@@ -4,6 +4,7 @@ description: Build your first chirp-ui screen, one step at a time.
 draft: false
 weight: 40
 lang: en
+layout: doc
 type: tutorial
 keywords: [chirp-ui, tutorial, getting started, walkthrough]
 

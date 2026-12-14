@@ -88,3 +88,6 @@ site/.bengal/
 node_modules/
 
 # uv (uv.lock committed for reproducible builds)
+
+# Isolated Furatena checkout for documentation
+/.publisher/

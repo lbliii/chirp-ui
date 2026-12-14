@@ -1,0 +1,51 @@
+presentation:
+  layout: docs
+  skin: lagoon
+  trusted_capabilities:
+  - scripts
+site:
+  name: Chirp UI
+  tagline: Deprecated · Migration guide
+  description: Find the macro, styles and behavior behind an existing screen. Move
+    a field into a template your app owns without changing how its form submits.
+  mark: C
+  home:
+    cta_primary:
+      label: Migrate one field
+      href: /docs/get-started/app-owned-field/
+    cta_secondary:
+      label: Browse components
+      href: /docs/components/
+  navigation:
+    documentation:
+      menu_label: Documentation
+      dropdown_href: /docs/
+      overview:
+        href: /docs/
+        kicker: Explore
+        title: Chirp UI
+        blurb: Find the macro, styles and behavior behind an existing screen. Move
+          a field into a template your app owns without changing how its form submits.
+      links:
+      - href: /docs/get-started/app-owned-field/
+        label: Migrate one field
+        blurb: Existing integrations
+        icon: book-open
+      - href: /docs/components/
+        label: Browse components
+        blurb: Chirp UI documentation
+        icon: code
+    develop:
+      menu_label: Tools
+      dropdown_href: /develop/
+      overview:
+        href: /develop/
+        kicker: Chirp UI
+        title: Documentation tools
+        blurb: Explore the catalog and machine-readable reference.
+      links:
+      - href: /develop/
+        label: Catalog and exports
+        blurb: Find Markdown, search and agent resources.
+        icon: code
+mounts: mounts.yaml

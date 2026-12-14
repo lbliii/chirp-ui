@@ -4,6 +4,7 @@ description: Explore chirp-theme layout families — tutorials, tracks, blog, re
 draft: false
 weight: 50
 lang: en
+layout: doc
 type: layouts
 ---
 

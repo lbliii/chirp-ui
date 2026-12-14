@@ -213,7 +213,7 @@ the layout chain from Chirp's merged `_context.py` results. When using the
 ```
 
 The rendering macro is `shell_actions_bar(shell_actions)` from
-`chirpui/shell_actions.html`. See [Chirp's app-shell guide](https://lbliii.github.io/chirp/docs/guides/app-shell/#shell-actions)
+`chirpui/shell_actions.html`. See [Chirp's app-shell guide](https://lbliii.github.io/chirp/docs/build-apps/ui-extensions/app-shell/#shell-actions)
 for the full cascade/override pattern (primary, controls, overflow zones;
 `remove=`; `mode="replace"`).
 
@@ -244,7 +244,7 @@ For the full tabbed layout structure, prefer extending `chirpui/tabbed_page_layo
 
 Pass `tab_items` and `current_path` in page context. ChirpUI also keeps the older `tabbed_page_layout(...)` macro for compatibility, but extending the template is the recommended path for apps that use Chirp fragment targets.
 
-See [Chirp's chirp-ui guide](https://lbliii.github.io/chirp/docs/guides/chirp-ui/) for full app-shell patterns and htmx integration.
+See [Chirp's chirp-ui guide](https://lbliii.github.io/chirp/docs/build-apps/ui-extensions/chirp-ui/) for full app-shell patterns and htmx integration.
 
 ### HTMX fragment targets
 
@@ -317,7 +317,7 @@ Alpine.safeData("myWidget", function() {
 
 The inline `<script>` executes during DOM parsing — before Alpine's deferred CDN script runs. Chirp's `safeData` helper queues the registration and drains it on `alpine:init`, so the component is available when Alpine discovers `x-data` attributes.
 
-See [Chirp's filesystem routing guide](https://lbliii.github.io/chirp/docs/routing/filesystem-routing/#composition-not-inheritance) for the full explanation of the composition model.
+See [Chirp's layout guide](https://lbliii.github.io/chirp/docs/build-apps/html-fragments/layout-patterns/#mounted-pages-compose-they-do-not-inherit) for the full explanation of the composition model.
 
 ## Debugging
 
